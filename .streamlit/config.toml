@@ -1,0 +1,11 @@
+[server]
+# Chỉ mở cho máy này, không cho máy khác trong mạng truy cập
+address = "localhost"
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#257de0"
